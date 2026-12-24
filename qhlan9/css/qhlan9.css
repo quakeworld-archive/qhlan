@@ -1,0 +1,250 @@
+html{
+  height: 100%;
+}
+
+body{
+	padding: 0px;
+	margin: 0px;
+	background-color: #1a3647;
+	color: #ffffff;
+	font-family: tahoma, verdana, arial, sans-serif;
+	font-size: 11px;
+  height: 100%;
+}
+
+form{
+margin: 0;
+padding: 0;
+}
+
+img{
+	border: 0px;
+}
+
+ul{
+	margin: 20px;
+}
+
+li{
+	margin: 8px 2px;
+}
+
+
+
+#holder{
+	padding: 0px;
+	margin: 0px;
+	background-color: #1a3647;
+  width: 850px;
+  height: 100%; 
+
+}
+
+#left{
+	padding: 0px;
+	margin: 0px;
+  float: left;
+  width: 124px;
+  height: 100%;
+  background-image: url(../images/darkfade_left.jpg);  
+  background-repeat: repeat-y;
+  background-color #ffffff;
+}
+
+#right{
+	padding: 0px;
+	margin: 0px;
+  float: right;
+  width: 21px;
+  height: 100%;
+  background-image: url(../images/darkfade_right.jpg);
+  background-repeat: repeat-y;
+  background-color #ffffff; 
+}
+
+#content{
+  padding: 0px;
+  margin: 0px;
+  float: left;
+	background-color: #426385;
+  width: 703px;
+  height: *;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #ffffff;
+}
+
+#loggo{
+  border-bottom: 1px solid #ffffff; 
+}
+
+
+#menu{
+  float: left;
+  padding: 0px;
+  margin: 0px;
+  margin-top: 4px;
+  padding-left: 3px;
+  background-color: #426385; 
+  width: 171px;
+}
+
+#menu li{
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+
+}
+
+#mainhold{
+  float: right;
+  width: 516px;
+  margin-top: 3px;
+  padding-right: 2px; 
+}
+
+#main{
+  padding: 0px 20px 0px 0px;
+  margin: 0px; 
+  padding-top: 7px;
+  padding-left: 17px;
+  background-image: url(../images/menu_background.jpg);
+  background-repeat: no-repeat;
+  background-color: #426385;  
+
+}
+
+#maintitle{
+  font-family: Arial;
+  font-size: 16pt;
+  font-weight: bold;
+  width: 90%;
+  padding: 0px;
+  margin: 0px 0px 10px; 
+  padding-top: 7px;
+  background-image: url(../images/hline.png);
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-color: #426385;  
+
+}
+
+#bigimage{
+  margin-top: 20px;
+  border: 1px solid #ffffff;
+}
+
+#lshold{
+  clear: left;
+  float: left;
+  padding-left: 3px;
+  margin-top: 5px;
+  width: 176px;
+}
+
+#loginsponsholder{
+  width: 171px;
+
+  background-image: url(../images/loginsponsholder.jpg);
+  background-repeat: no-repeat;
+  padding: 2px;
+}
+
+.ls{
+  padding-top: 2px;
+  padding-left:4px;
+}
+
+#loginholder{ 
+  background-color: #ffffff;
+}
+
+#loginholder_text{ 
+  padding: 10px;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+#loginholder form{
+  color: #000000;
+  padding: 0 0 22px 22px;
+}
+
+#username{
+  width: 115px;
+  background-color: #d7e8f1;
+}
+
+#password{
+  width: 100px;
+  background-color: #d7e8f1;
+}
+
+#sponsors{
+  
+
+  margin-top: 1px;
+
+  background-color: #ffffff;
+}
+
+
+.spon{
+  margin-top: 8px;
+  margin-left: 20px;
+  
+}
+
+#stats{
+
+  padding: 15px;
+  color: #000000;
+}
+
+#test{
+  margin-left: 10px;
+}
+
+#smalimage{
+  clear: both;
+  border: 1px solid #ffffff; 
+  margin: 2px;
+  margin-top: 10px;
+}
+
+
+.ram{
+  border: 1px solid #ffffff;
+}
+
+
+
+/*	Från gamla css:en - 2005-12-09
+	Kolla vilka som behövs av dessa
+*/
+
+.l_useredit_body				{ color: white; background-color: #1a3647; padding: 8px; }
+.l_useredit_item				{ color: white; border: 1px solid #d7e8f1; margin: 0px; width: 500px; }
+.l_useredit_item_header			{ color: white; background-color: #d7e8f1; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_useredit_item_content		{ color: white; background-color: #426385; margin: 0px 1px 1px; padding: 8px 5px; }
+.l_useredit_item_title			{ color: black; font-family: Arial; font-size: 8pt; font-weight: bold; }
+.l_useredit_itemdata			{ color: white; border: 1px solid #d7e8f1; margin: 8px 0px; }
+.l_useredit_itemdata_header		{ color: white; background-color: #d7e8f1; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_useredit_itemdata_content	{ color: white; background-color: #426385; margin: 0px 1px 1px; padding: 2px 5px; }
+.l_useredit_itemdata_title		{ color: black; font-family: Arial; font-size: 8pt; font-weight: bold; }
+.l_useredit_textarea			{ color: white; border: 1px solid #d7e8f1; margin: 8px 2px; width: 500px; height: 200px; }
+.l_useredit_input				{ color: black; font-family: Arial; font-size: 8pt; width: 200px; }
+.l_useredit_select				{ color: black; font-family: Arial; font-size: 8pt; width: 200px; }
+.l_useredit_button				{ color: black; font-family: Arial; font-size: 8pt; width: 100px; }
+
+.l_usershow_body				{ padding: 8px; }
+.l_usershow_item				{ margin: 0px; width: 500px; }
+.l_usershow_item_row			{ background-color: #EBD6D6; }
+.l_usershow_item_content		{ font-family: Arial; font-size: 8pt; padding: 2px 0px 2px 4px; }
+.l_usershow_item_title			{ font-family: Arial; font-size: 8pt; font-weight: bold; }
+
+.tablespace						{ width: 105px;}
+.formtemp						{ width: 200px; font-size: 8pt; }
+.formbutttmp					{ width: 80px; font-size: 8pt; }
+.formbutttmp2					{ width: 115px; font-size: 8pt;}
+.formfieldtmp					{ width: 200px; }
+.formfieldtmp2					{ width: 120px; }

@@ -1,0 +1,47 @@
+.text { font-family: Verdana, Helvetica, Arial; font-size: 11px; line-height: 14px }
+.white { color: white }
+.mini { font-family: Verdana, Helvetica, Arial; font-size: 10px; line-height: 13px }
+.gray { font-family: Verdana, Helvetica, Arial; font-size: 10px; color: #738494 }
+.form { font-family: Verdana, Helvetica, Arial; font-size: 11px; background-color: #243E57; color: white; border: solid 2px #D2D2D2 }
+.form2 { font-family: Verdana, Helvetica, Arial; font-size: 11px; background-color: #192A3C; color: white }
+.form3 { font-family: Verdana, Helvetica, Arial; font-size: 11px; background-color: #192A3C; color: white }
+
+#copy { position: absolute; top: 581px; left: 13px; visibility: visible }
+#textlayer { position: absolute; top: 148px; left: 180px; width: 70%; visibility: visible }
+
+BODY.main
+	{ 
+		color: #FFCB95;
+		font-family: Verdana, Helvetica, Arial;
+		font-size: 11px;
+		line-height: 14px;
+		background-color: #243E57;
+		background-image: url(../images/background.jpg);
+		scrollbar-face-color: #192A3C;
+	    scrollbar-highlight-color: #445A6F;
+	    scrollbar-shadow-color: #000000;
+	    scrollbar-3dlight-color: #445A6F;
+	    scrollbar-arrow-color: #EFB579;
+	    scrollbar-track-color: #445A6F;
+	    scrollbar-darkshadow-color: #000000;
+	}
+
+BODY.seatbox
+	{ 
+		color: #FFCB95;
+		font-family: Verdana, Helvetica, Arial;
+		font-size: 11px;
+		line-height: 14px;
+		background-color: #243E57;
+		background-image: none;
+	}
+
+a:active.redlink { color: white; text-decoration: none }
+a:visited.redlink { color: #FFCB95; text-decoration: none }
+a:link.redlink { color: #FFCB95; text-decoration: none }
+a:hover.redlink { color: white; text-decoration: none }
+
+a:active { color: white; text-decoration: none }
+a:visited { color: #D2D2D2; text-decoration: none }
+a:link { color: #D2D2D2; text-decoration: none }
+a:hover { color: white; text-decoration: none }

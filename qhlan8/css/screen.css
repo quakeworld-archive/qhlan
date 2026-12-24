@@ -1,0 +1,105 @@
+html {
+  height: 100%; 
+} 
+
+body {
+  height: 100%; 
+  margin: 0; 
+  padding: 0;
+  background: url(../images/background.png) repeat; 
+} 
+
+p {
+  margin: 0 0 5px;
+}
+
+#layout {
+  width: 760px; 
+  height: 100%; 
+  margin: 0 auto; 
+  padding: 0 30px; 
+  background-color: #656565; 
+  border-left: 1px solid #000000; 
+  border-right: 1px solid #000000; 
+} 
+
+#top {
+  width: 748px; 
+  height: 28px; 
+  padding: 134px 0 0 12px; 
+  margin-bottom: 8px; 
+  background: url(../images/top.png) repeat; 
+} 
+
+#top .top_link {
+  width: 750px; 
+  height: 112px; 
+  margin: -120px 0px 8px -8px;
+  border: 0px solid red;
+  cursor: hand;
+} 
+
+#top .top_button {
+  float: left; 
+  margin-right: 6px; 
+  border: 0px; 
+} 
+
+#top .top_button_hover {
+  float: left; 
+  margin-right: 6px;
+  border: 0px;
+  display: none;
+} 
+
+#main {
+  width: 570px; 
+  border: 1px solid #000000; 
+  background: #2d2d2d; 
+} 
+
+#right {
+  width: 180px; 
+  float: right; 
+} 
+
+.right_field {
+  width: 178px; 
+  margin-bottom: 8px; 
+  border: 1px solid #000000; 
+  background: #2d2d2d; 
+} 
+
+.right_image {
+  width: 178px; 
+  height: 134px; 
+  margin-bottom: 8px; 
+  border: 1px solid #000000; 
+} 
+
+.field_border {
+  width: auto; 
+  border-left: 1px solid #707070; 
+} 
+
+.field_header {
+  width: auto; 
+  height: 15px; 
+  padding: 1px 0 0 4px; 
+  font: bold 10px Verdana; 
+  color: #ffffff; 
+  background: url(../images/field_header_background.png) repeat; 
+}
+ 
+.field_content {
+  width: auto; 
+  margin: 0 2px 2px 1px; 
+  padding: 8px; 
+  font: normal 10px Verdana; 
+  border: 1px solid #000000; 
+  background: #ffffff; 
+}
+
+.img_border {
+  border: 1px solid #000000; 
+} 

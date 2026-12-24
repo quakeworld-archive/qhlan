@@ -1,0 +1,87 @@
+QH-LAN #4 | QuakeWorld Servers
+------------------------------
+
+DUEL SERVER #1:
+duel1.qhlan.org:27500
+duel1.qhlan.org:27502
+duel1.qhlan.org:27503
+duel1.qhlan.org:27504
+duel1.qhlan.org:27505
+duel1.qhlan.org:27506
+duel1.qhlan.org:27507
+
+DUEL SERVER #2:
+duel2.qhlan.org:27501
+duel2.qhlan.org:27502
+duel2.qhlan.org:27503
+duel2.qhlan.org:27504
+duel2.qhlan.org:27505
+duel2.qhlan.org:27506
+duel2.qhlan.org:27507
+
+DUEL SERVER #3:
+duel3.qhlan.org:27501
+duel3.qhlan.org:27502
+duel3.qhlan.org:27503
+duel3.qhlan.org:27504
+duel3.qhlan.org:27505
+duel3.qhlan.org:27506
+duel3.qhlan.org:27507
+
+2ON2 SERVER #1:
+quad1.qhlan.org:27501
+quad1.qhlan.org:27502
+quad1.qhlan.org:27503
+quad1.qhlan.org:27504
+quad1.qhlan.org:27505
+
+2ON2 SERVER #2:
+quad2.qhlan.org:27501
+quad2.qhlan.org:27502
+quad2.qhlan.org:27503
+quad2.qhlan.org:27504
+quad2.qhlan.org:27505
+
+2ON2 SERVER #3:
+quad3.qhlan.org:27501
+quad3.qhlan.org:27502
+quad3.qhlan.org:27503
+quad3.qhlan.org:27504
+quad3.qhlan.org:27505
+
+TEAM SERVER #1:
+team1.qhlan.org:27501
+team1.qhlan.org:27502
+team1.qhlan.org:27503
+
+TEAM SERVER #2:
+team2.qhlan.org:27501
+team2.qhlan.org:27502
+team2.qhlan.org:27503
+
+TEAM SERVER #3:
+team3.qhlan.org:27501
+team3.qhlan.org:27502
+team3.qhlan.org:27503
+
+FFA/RA SERVER #1:
+other.qhlan.org:27501
+other.qhlan.org:27502
+other.qhlan.org:27503
+other.qhlan.org:27504
+
+QIZMO 1:
+qizmo1.qhlan.org:28000
+qizmo1.qhlan.org:28001
+
+QIZMO 2:
+qizmo2.qhlan.org:28000
+qizmo2.qhlan.org:28001
+
+QIZMO 3:
+qizmo3.qhlan.org:28000
+qizmo3.qhlan.org:28001
+
+QIZMO 4:
+qizmo4.qhlan.org:28000
+qizmo4.qhlan.org:28001

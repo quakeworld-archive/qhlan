@@ -1,0 +1,22 @@
+/* Redrawn for the archive: the pictures behind the logo, tabs and boxes of QHLAN 12-14 were never saved. */
+body { background: #4d463d linear-gradient(#2a2622, #4d463d 420px) no-repeat; }
+#wrapper { width: 950px; margin: 0 auto; padding: 12px 0; }
+#logo { padding: 0; }
+#logo a, #wrapper #logo { display: block; width: 315px; height: 85px; font: bold 40px/85px Georgia, serif; color: #ecdf88; text-decoration: none; }
+#logo a::before, #wrapper #logo::before { content: "QHLAN 12"; }
+.qhlan13 #logo a::before { content: "QHLAN 13"; }
+.qhlan14 #wrapper #logo::before { content: "QHLAN 14"; }
+#logo br { display: none; }
+#tabs li a { background: #332e29; border-radius: 4px 4px 0 0; }
+#tabs li.current_page_item a { background: #1e1c1a; }
+#navigation { background: #1e1c1a; margin-bottom: 10px; border-radius: 4px; }
+.box { border: 1px solid #1e1c1a; border-radius: 4px; background: #35302b; box-sizing: border-box; }
+.box .box_title { background: #26221f; padding-left: 12px; color: #a3968e; }
+.box_title h1, .box_title h2, .box_title h3 { color: #a3968e; }
+.box .box_content { background: none; }
+.box .nice_list td, .box .nice_list th { color: #c6b2a4; }
+.box_user { background: #2b3942; }
+.box_user .box_title { background: #212c33; color: #afc8d4; }
+.box_user .form_table td { color: #afc8d4; }
+.qhlan14 #content.col3, .qhlan14 .box_med { width: 100%; }
+.qhlan14 .entry b { color: #dadad5; }

@@ -1,0 +1,789 @@
+
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+ <head>
+<meta charset="utf-8">
+  <title>QHLAN 7</title>
+  <style type="text/css"><!--
+P		{ margin: 2px 2px 8px; }
+H2		{ margin: 0px; font-family: Verdana; font-size: 9pt; }
+TD	{ font-family: Arial; font-size: 10pt; font-weight: normal; text-align: left; }
+TH	{ font-family: Arial; font-size: 10pt; font-weight: bold; text-align: left; }
+
+
+.l_default_item				{ font-family: Arial; border: 1px solid #EBD6D6; margin: 8px 2px; width: 100%; }
+.l_default_item_header		{ font-family: Verdana; font-size: 11pt; background-color: #EBD6D6; margin: 1px 1px 0px; padding: 2px 5px; width: 100%; }
+.l_default_item_content		{ font-family: Verdana; font-size: 8pt; background-color: #F5EAEA; margin: 0px 1px 1px; padding: 2px 5px 8px; }
+.l_default_item_title		{ font-family: Verdana; font-size: 9pt; font-weight: bold; }
+.l_default_item_subtitle	{ font-family: Verdana; font-size: 8pt; font-weight: bold; }
+.l_default_item_image		{ border: 1px solid #000000; margin: 8px 2px; width: 100px; height: 60px; cursor: hand; }
+.l_default_admin_edit		{ font-family: Verdana; font-size: 7pt; border: 1px solid #BFBFBF; padding: 1px 3px; cursor: hand; }
+.l_default_admin_edit:hover	{ border: 1px solid #9F9F9F; }
+.l_default_admin_edit:active{ border: 1px solid #7F7F7F; background-color: #D7D7D7; }
+.l_default_subpages			{  }
+
+.l_default_item2			{ font-family: Arial; border: 1px solid #CDDAEB; margin: 8px 2px; width: 100%; }
+.l_default_item2_header		{ font-family: Verdana; font-size: 11pt; background-color: #CDDAEB; margin: 1px 1px 0px; padding: 2px 5px; width: 100%; }
+.l_default_item2_content	{ font-family: Verdana; font-size: 9pt; background-color: #E2ECF8; margin: 0px 1px 1px; padding: 2px 5px 8px; }
+.l_default_item2_title		{ font-family: Verdana; font-size: 11pt; font-weight: bold; }
+.l_default_item2_image		{ border: 1px solid #000000; margin: 8px 2px; }
+
+.l_start_item				{ font-family: Arial; border: 1px solid #EBD6D6; margin: 8px 2px; width: 100%; }
+.l_start_item_header		{ font-family: Verdana; font-size: 12pt; background-color: #EBD6D6; margin: 1px 1px 0px; padding: 2px 5px; width: 100%; }
+.l_start_item_content		{ font-family: Verdana; font-size: 9pt; background-color: #F5EAEA; margin: 0px 1px 1px; padding: 2px 5px 8px; }
+.l_start_item_title			{ font-family: Verdana; font-size: 12pt; font-weight: bold; }
+.l_start_item_subtitle		{ font-family: Verdana; font-size: 10pt; font-weight: bold; }
+.l_start_item_image			{ border: 1px solid #000000; margin: 8px 2px; width: 100px; height: 60px; cursor: hand; }
+.l_start_itemdata			{ margin: 8px 0px; }
+
+.l_edit_body				{ background-color: #FFFFFF; padding: 8px; }
+.l_edit_item				{ border: 1px solid #BFBFBF; margin: 0px; width: 500px; }
+.l_edit_item_header			{ background-color: #DFDFDF; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_edit_item_content		{ background-color: #EFEFEF; margin: 0px 1px 1px; padding: 8px 5px; }
+.l_edit_item_title			{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+.l_edit_itemdata			{ border: 1px solid #BFBFBF; margin: 8px 0px; }
+.l_edit_itemdata_header		{ background-color: #DFDFDF; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_edit_itemdata_content	{ background-color: #EFEFEF; margin: 0px 1px 1px; padding: 2px 5px; }
+.l_edit_itemdata_title		{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+.l_edit_textarea			{ border: 1px solid #DFDFFF; margin: 8px 2px; width: 500px; height: 200px; }
+
+.l_useredit_body			{ background-color: #FFFFFF; padding: 8px; }
+.l_useredit_item			{ border: 1px solid #BFBFBF; margin: 0px; width: 500px; }
+.l_useredit_item_header		{ background-color: #DFDFDF; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_useredit_item_content	{ background-color: #EFEFEF; margin: 0px 1px 1px; padding: 8px 5px; }
+.l_useredit_item_title		{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+.l_useredit_itemdata		{ border: 1px solid #BFBFBF; margin: 8px 0px; }
+.l_useredit_itemdata_header	{ background-color: #DFDFDF; margin: 1px 1px 0px; padding: 2px 5px; }
+.l_useredit_itemdata_content{ background-color: #EFEFEF; margin: 0px 1px 1px; padding: 2px 5px; }
+.l_useredit_itemdata_title	{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+.l_useredit_textarea		{ border: 1px solid #DFDFFF; margin: 8px 2px; width: 500px; height: 200px; }
+.l_useredit_input			{ font-family: Arial; font-size: 11pt; width: 200px; }
+.l_useredit_select			{ font-family: Arial; font-size: 11pt; width: 200px; }
+.l_useredit_button			{ font-family: Arial; font-size: 11pt; width: 100px; }
+
+.l_usershow_body			{ padding: 8px; }
+.l_usershow_item			{ margin: 0px; width: 500px; }
+.l_usershow_item_row		{ background-color: #EBD6D6; }
+.l_usershow_item_content	{ font-family: Arial; font-size: 9pt; }
+.l_usershow_item_title		{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+.l_useredit_itemdata		{ margin: 8px 0px; }
+.l_useredit_itemdata_header	{ margin: 1px 1px 0px; padding: 2px 5px; }
+.l_useredit_itemdata_content{ margin: 0px 1px 1px; padding: 2px 5px; }
+.l_useredit_itemdata_title	{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+
+.l_news_item				{ border: 0px solid #EBD6D6; margin: 0px 0px 20px; width: 100%; }
+.l_news_item_header			{ margin: 1px 1px 0px; padding: 0px; }
+.l_news_item_content		{ margin: 0px 1px 1px; padding: 0px; }
+.l_news_item_title			{ font-family: Arial; font-size: 11pt; font-weight: bold; }
+
+.l_seatinfo_image			{ border: 1px solid #000000; margin: 2px; width: 50px; height: 70px; cursor: hand; }
+
+
+#l_seatinfo	{ 
+/*	position: absolute;
+	top: 150px;
+	left: 500px;
+	border: 1px solid red; */
+	background-color: #FFFFFF;
+	width: 180px;
+	height: 96px;
+	padding: 6px;
+	text-align: left;
+	font-family: Verdana;
+	font-size: 9pt;
+/*	visibility: hidden;*/
+}
+
+
+
+
+
+/* CSS code from qhlan4/intour site */
+
+.redline	{ background-color: #B81414; height: 4px; border: 1px 0px 0px solid black; }
+
+.main { font-family: Verdana, Helvetica, Arial; font-size: 11px; line-height: 14px }
+.small { font-family: Verdana, Helvetica, Arial; font-size: 10px; line-height: 14px; color: #494949 }
+.small2 { font-family: Verdana, Helvetica, Arial; font-size: 10px; line-height: 14px; font-weight: bold; color: white }
+.headline { font-family: Verdana, Helvetica, Arial; font-size: 17px; font-weight: bold; color: #002458 }
+.headline2 { font-family: Verdana, Helvetica, Arial; font-size: 12px; font-weight: bold; color: #002458 }
+.news_date { font-family: Arial; font-size: 9px; line-height: 14px; color: #002458 }
+.news_headline { font-family: Verdana, Helvetica, Arial; font-size: 11px; line-height: 14px; font-weight: bold; color: #002458 }
+.copyright { font-family: Arial; font-size: 9px; color: #A3A3A3 }
+.menu { font-family: Verdana, Helvetica, Arial; font-size: 10px; color: white; text-align: bottom; }
+.menu_hidden { font-family: Verdana, Helvetica, Arial; font-size: 10px; color: #BFBFBF; text-align: bottom; }
+.form { font-family: Verdana, Helvetica, Arial; font-size: 11px; border: solid 1px black }
+.form2 { font-family: Verdana, Helvetica, Arial; font-size: 11px; font-weight: bold; color: white; background-color: black; border: solid 2px white; line-height: 16px }
+
+BODY
+	{ 
+		color: black;
+		background-color: #E4EAF2;
+		margin: 0px;
+	}
+
+a:active.menu { color: white; text-decoration: none }
+a:visited.menu { color: white; text-decoration: none }
+a:link.menu { color: white; text-decoration: none }
+a:hover.menu { color: #CECECE; text-decoration: none }
+
+a:active.redlink { color: #C47272; text-decoration: none; font-weight: bold }
+a:visited.redlink { color: #C47272; text-decoration: none; font-weight: bold }
+a:link.redlink { color: #C47272; text-decoration: none; font-weight: bold }
+a:hover.redlink { color: #B81414; text-decoration: none; font-weight: bold }
+
+a:active.bluelink { color: #648AB8; text-decoration: none; font-weight: bold }
+a:visited.bluelink { color: #648AB8; text-decoration: none; font-weight: bold }
+a:link.bluelink { color: #648AB8; text-decoration: none; font-weight: bold }
+a:hover.bluelink { color: #0F3568; text-decoration: none; font-weight: bold }
+
+a:active { color: #B81414; text-decoration: none }
+a:visited { color: #B81414; text-decoration: none }
+a:link { color: #B81414; text-decoration: none }
+a:hover { color: #0F3568; text-decoration: none }
+
+
+#seatmap { }
+#seatinfo { position: relative; top: -400px; left: 350px; border: 1px solid #CFCFCF; width: 160px; height: 120px; padding: 4px; color: black; background-color: #F3F3F3; }
+
+PRE { font: 8pt Lucida console; }
+
+  --></style>
+
+
+
+
+
+
+<link rel="stylesheet" href="../style.css">
+<script defer src="../lightbox.js"></script>
+</head>
+
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" class="main" scrollbar="yes">
+<!--*main*<br />-->
+
+<table cellpadding="0" cellspacing="0" border="0" height="100%" align="center"><tr><td width="564">
+<table cellpadding="0" cellspacing="0" border="0" class="main" width="564" height="100%">
+	<tr>
+		<td align="left" valign="top" width="553" colspan="2"><a href="./"></a></td>
+	</tr>
+	<tr height="16" valign="bottom">
+		<td align="right" bgcolor="black" width="553" class="menu"><center><b>&nbsp; <a href="page-3.html" class='menu'>News</a> &nbsp;&nbsp; <a href="page-4.html" class='menu'>Information</a> &nbsp;&nbsp; <a href="page-18.html" class='menu'>Tournaments</a> &nbsp;&nbsp; <a href="page-36.html" class='menu'>Sign up</a> &nbsp;&nbsp; <a href="page-41.html" class='menu'>Seat booking</a> &nbsp;&nbsp; <a href="page-51.html" class='menu'>Registered</a> &nbsp;&nbsp; <a href="page-74.html" class='menu'>Forum</a> &nbsp;</b></center></td>
+	<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+	</tr>
+	<tr>
+		<td align="center" bgcolor="black" width="553"><img src="../qhlan3/space.gif" width="1" height="4"></td>
+		<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+	</tr>
+	<tr>
+		<td width="553" style="border-left: solid 1px black" bgcolor="white" class="redline"><img src="../qhlan4/images/redline.gif" width="553" height="4"></td>
+		<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+	</tr>
+	<tr>
+		<td align="left" valign="top" width="553" style="border-left: solid 1px black" height="100%" bgcolor="white">
+
+
+
+<table cellpadding="6" cellspacing="0" border="0" width="553">
+	<tr>
+		<td align="left" bgcolor="#F3F3F3" class="headline">Seat booking</td>
+		<td align="right" bgcolor="#F3F3F3" class="small">&nbsp;</td>
+	</tr>
+	<tr>
+
+
+		<td colspan="2">
+	
+		<img src="../qhlan3/space.gif" width="1" height="1"></td>
+	</tr>
+	<tr>
+		<td align="left" valign="top" colspan="2" class="main">
+
+<div class="l_default_item">
+ <div class="l_default_item_header">
+  <span class="l_default_item_title"><a href="#">&raquo; Seat booking &laquo;</a></span>
+ </div>
+
+ 
+ <div class="l_default_item_content" id="div96">
+<span class='l_default_item_subtitle'></span> <table width="100%">
+ <tr>
+  <td valign="top" class="l_default_item_content">When we have received your entrance fee, you will be able to book a seat by clicking on the map below.<br />
+  </td>
+  <td align="right" valign="top">
+  </td>
+ </tr>
+</table>
+
+<!--OBJECT data="images/seats-1.jpg" usemap="#map1" style="border: 1px solid #DFDFDF;"-->
+<a href="images/seats-1.png"><img src="images/seats-1.png" usemap="#map1" style="border: 1px solid #DFDFDF;"></a>
+ <MAP name="map1">
+  <area href="#1" shape="rect" coords="73,272,82,284"></a>
+  <area href="#2" shape="rect" coords="81,272,90,284"></a>
+  <area href="#3" shape="rect" coords="90,272,99,284"></a>
+  <area href="#4" shape="rect" coords="98,272,107,284"></a>
+  <area href="#5" shape="rect" coords="107,272,116,284"></a>
+  <area href="#6" shape="rect" coords="115,272,124,284"></a>
+  <area href="#7" shape="rect" coords="124,272,133,284"></a>
+  <area href="#8" shape="rect" coords="132,272,141,284"></a>
+  <area href="#9" shape="rect" coords="141,272,150,284"></a>
+  <area href="#10" shape="rect" coords="149,272,158,284"></a>
+  <area href="#11" shape="rect" coords="158,272,167,284"></a>
+  <area href="#12" shape="rect" coords="166,272,175,284"></a>
+  <area href="#13" shape="rect" coords="175,272,184,284"></a>
+  <area href="#14" shape="rect" coords="183,272,192,284"></a>
+  <area href="#15" shape="rect" coords="192,272,201,284"></a>
+  <area href="#16" shape="rect" coords="200,272,209,284"></a>
+  <area href="#17" shape="rect" coords="73,288,82,300"></a>
+  <area href="#18" shape="rect" coords="81,288,90,300"></a>
+  <area href="#19" shape="rect" coords="90,288,99,300"></a>
+  <area href="#20" shape="rect" coords="98,288,107,300"></a>
+  <area href="#21" shape="rect" coords="107,288,116,300"></a>
+  <area href="#22" shape="rect" coords="115,288,124,300"></a>
+  <area href="#23" shape="rect" coords="124,288,133,300"></a>
+  <area href="#24" shape="rect" coords="132,288,141,300"></a>
+  <area href="#25" shape="rect" coords="141,288,150,300"></a>
+  <area href="#26" shape="rect" coords="149,288,158,300"></a>
+  <area href="#27" shape="rect" coords="158,288,167,300"></a>
+  <area href="#28" shape="rect" coords="166,288,175,300"></a>
+  <area href="#29" shape="rect" coords="175,288,184,300"></a>
+  <area href="#30" shape="rect" coords="183,288,192,300"></a>
+  <area href="#31" shape="rect" coords="192,288,201,300"></a>
+  <area href="#32" shape="rect" coords="200,288,209,300"></a>
+  <area href="#33" shape="rect" coords="317,272,326,284"></a>
+  <area href="#34" shape="rect" coords="325,272,334,284"></a>
+  <area href="#35" shape="rect" coords="334,272,343,284"></a>
+  <area href="#36" shape="rect" coords="342,272,351,284"></a>
+  <area href="#37" shape="rect" coords="351,272,360,284"></a>
+  <area href="#38" shape="rect" coords="359,272,368,284"></a>
+  <area href="#39" shape="rect" coords="368,272,377,284"></a>
+  <area href="#40" shape="rect" coords="376,272,385,284"></a>
+  <area href="#41" shape="rect" coords="385,272,394,284"></a>
+  <area href="#42" shape="rect" coords="393,272,402,284"></a>
+  <area href="#43" shape="rect" coords="402,272,411,284"></a>
+  <area href="#44" shape="rect" coords="410,272,419,284"></a>
+  <area href="#45" shape="rect" coords="419,272,428,284"></a>
+  <area href="#46" shape="rect" coords="427,272,436,284"></a>
+  <area href="#47" shape="rect" coords="436,272,445,284"></a>
+  <area href="#48" shape="rect" coords="444,272,453,284"></a>
+  <area href="#49" shape="rect" coords="317,288,326,300"></a>
+  <area href="#50" shape="rect" coords="325,288,334,300"></a>
+  <area href="#51" shape="rect" coords="334,288,343,300"></a>
+  <area href="#52" shape="rect" coords="342,288,351,300"></a>
+  <area href="#53" shape="rect" coords="351,288,360,300"></a>
+  <area href="#54" shape="rect" coords="359,288,368,300"></a>
+  <area href="#55" shape="rect" coords="368,288,377,300"></a>
+  <area href="#56" shape="rect" coords="376,288,385,300"></a>
+  <area href="#57" shape="rect" coords="385,288,394,300"></a>
+  <area href="#58" shape="rect" coords="393,288,402,300"></a>
+  <area href="#59" shape="rect" coords="402,288,411,300"></a>
+  <area href="#60" shape="rect" coords="410,288,419,300"></a>
+  <area href="#61" shape="rect" coords="419,288,428,300"></a>
+  <area href="#62" shape="rect" coords="427,288,436,300"></a>
+  <area href="#63" shape="rect" coords="436,288,445,300"></a>
+  <area href="#64" shape="rect" coords="444,288,453,300"></a>
+  <area href="#65" shape="rect" coords="73,241,82,253"></a>
+  <area href="#66" shape="rect" coords="81,241,90,253"></a>
+  <area href="#67" shape="rect" coords="90,241,99,253"></a>
+  <area href="#68" shape="rect" coords="98,241,107,253"></a>
+  <area href="#69" shape="rect" coords="107,241,116,253"></a>
+  <area href="#70" shape="rect" coords="115,241,124,253"></a>
+  <area href="#71" shape="rect" coords="124,241,133,253"></a>
+  <area href="#72" shape="rect" coords="132,241,141,253"></a>
+  <area href="#73" shape="rect" coords="141,241,150,253"></a>
+  <area href="#74" shape="rect" coords="149,241,158,253"></a>
+  <area href="#75" shape="rect" coords="158,241,167,253"></a>
+  <area href="#76" shape="rect" coords="166,241,175,253"></a>
+  <area href="#77" shape="rect" coords="175,241,184,253"></a>
+  <area href="#78" shape="rect" coords="183,241,192,253"></a>
+  <area href="#79" shape="rect" coords="192,241,201,253"></a>
+  <area href="#80" shape="rect" coords="200,241,209,253"></a>
+  <area href="#81" shape="rect" coords="73,257,82,269"></a>
+  <area href="#82" shape="rect" coords="81,257,90,269"></a>
+  <area href="#83" shape="rect" coords="90,257,99,269"></a>
+  <area href="#84" shape="rect" coords="98,257,107,269"></a>
+  <area href="#85" shape="rect" coords="107,257,116,269"></a>
+  <area href="#86" shape="rect" coords="115,257,124,269"></a>
+  <area href="#87" shape="rect" coords="124,257,133,269"></a>
+  <area href="#88" shape="rect" coords="132,257,141,269"></a>
+  <area href="#89" shape="rect" coords="141,257,150,269"></a>
+  <area href="#90" shape="rect" coords="149,257,158,269"></a>
+  <area href="#91" shape="rect" coords="158,257,167,269"></a>
+  <area href="#92" shape="rect" coords="166,257,175,269"></a>
+  <area href="#93" shape="rect" coords="175,257,184,269"></a>
+  <area href="#94" shape="rect" coords="183,257,192,269"></a>
+  <area href="#95" shape="rect" coords="192,257,201,269"></a>
+  <area href="#96" shape="rect" coords="200,257,209,269"></a>
+  <area href="#97" shape="rect" coords="317,241,326,253"></a>
+  <area href="#98" shape="rect" coords="325,241,334,253"></a>
+  <area href="#99" shape="rect" coords="334,241,343,253"></a>
+  <area href="#100" shape="rect" coords="342,241,351,253"></a>
+  <area href="#101" shape="rect" coords="351,241,360,253"></a>
+  <area href="#102" shape="rect" coords="359,241,368,253"></a>
+  <area href="#103" shape="rect" coords="368,241,377,253"></a>
+  <area href="#104" shape="rect" coords="376,241,385,253"></a>
+  <area href="#105" shape="rect" coords="385,241,394,253"></a>
+  <area href="#106" shape="rect" coords="393,241,402,253"></a>
+  <area href="#107" shape="rect" coords="402,241,411,253"></a>
+  <area href="#108" shape="rect" coords="410,241,419,253"></a>
+  <area href="#109" shape="rect" coords="419,241,428,253"></a>
+  <area href="#110" shape="rect" coords="427,241,436,253"></a>
+  <area href="#111" shape="rect" coords="436,241,445,253"></a>
+  <area href="#112" shape="rect" coords="444,241,453,253"></a>
+  <area href="#113" shape="rect" coords="317,257,326,269"></a>
+  <area href="#114" shape="rect" coords="325,257,334,269"></a>
+  <area href="#115" shape="rect" coords="334,257,343,269"></a>
+  <area href="#116" shape="rect" coords="342,257,351,269"></a>
+  <area href="#117" shape="rect" coords="351,257,360,269"></a>
+  <area href="#118" shape="rect" coords="359,257,368,269"></a>
+  <area href="#119" shape="rect" coords="368,257,377,269"></a>
+  <area href="#120" shape="rect" coords="376,257,385,269"></a>
+  <area href="#121" shape="rect" coords="385,257,394,269"></a>
+  <area href="#122" shape="rect" coords="393,257,402,269"></a>
+  <area href="#123" shape="rect" coords="402,257,411,269"></a>
+  <area href="#124" shape="rect" coords="410,257,419,269"></a>
+  <area href="#125" shape="rect" coords="419,257,428,269"></a>
+  <area href="#126" shape="rect" coords="427,257,436,269"></a>
+  <area href="#127" shape="rect" coords="436,257,445,269"></a>
+  <area href="#128" shape="rect" coords="444,257,453,269"></a>
+  <area href="#129" shape="rect" coords="73,210,82,222"></a>
+  <area href="#130" shape="rect" coords="81,210,90,222"></a>
+  <area href="#131" shape="rect" coords="90,210,99,222"></a>
+  <area href="#132" shape="rect" coords="98,210,107,222"></a>
+  <area href="#133" shape="rect" coords="107,210,116,222"></a>
+  <area href="#134" shape="rect" coords="115,210,124,222"></a>
+  <area href="#135" shape="rect" coords="124,210,133,222"></a>
+  <area href="#136" shape="rect" coords="132,210,141,222"></a>
+  <area href="#137" shape="rect" coords="141,210,150,222"></a>
+  <area href="#138" shape="rect" coords="149,210,158,222"></a>
+  <area href="#139" shape="rect" coords="158,210,167,222"></a>
+  <area href="#140" shape="rect" coords="166,210,175,222"></a>
+  <area href="#141" shape="rect" coords="175,210,184,222"></a>
+  <area href="#142" shape="rect" coords="183,210,192,222"></a>
+  <area href="#143" shape="rect" coords="192,210,201,222"></a>
+  <area href="#144" shape="rect" coords="200,210,209,222"></a>
+  <area href="#145" shape="rect" coords="73,226,82,238"></a>
+  <area href="#146" shape="rect" coords="81,226,90,238"></a>
+  <area href="#147" shape="rect" coords="90,226,99,238"></a>
+  <area href="#148" shape="rect" coords="98,226,107,238"></a>
+  <area href="#149" shape="rect" coords="107,226,116,238"></a>
+  <area href="#150" shape="rect" coords="115,226,124,238"></a>
+  <area href="#151" shape="rect" coords="124,226,133,238"></a>
+  <area href="#152" shape="rect" coords="132,226,141,238"></a>
+  <area href="#153" shape="rect" coords="141,226,150,238"></a>
+  <area href="#154" shape="rect" coords="149,226,158,238"></a>
+  <area href="#155" shape="rect" coords="158,226,167,238"></a>
+  <area href="#156" shape="rect" coords="166,226,175,238"></a>
+  <area href="#157" shape="rect" coords="175,226,184,238"></a>
+  <area href="#158" shape="rect" coords="183,226,192,238"></a>
+  <area href="#159" shape="rect" coords="192,226,201,238"></a>
+  <area href="#160" shape="rect" coords="200,226,209,238"></a>
+  <area href="#161" shape="rect" coords="317,210,326,222"></a>
+  <area href="#162" shape="rect" coords="325,210,334,222"></a>
+  <area href="#163" shape="rect" coords="334,210,343,222"></a>
+  <area href="#164" shape="rect" coords="342,210,351,222"></a>
+  <area href="#165" shape="rect" coords="351,210,360,222"></a>
+  <area href="#166" shape="rect" coords="359,210,368,222"></a>
+  <area href="#167" shape="rect" coords="368,210,377,222"></a>
+  <area href="#168" shape="rect" coords="376,210,385,222"></a>
+  <area href="#169" shape="rect" coords="385,210,394,222"></a>
+  <area href="#170" shape="rect" coords="393,210,402,222"></a>
+  <area href="#171" shape="rect" coords="402,210,411,222"></a>
+  <area href="#172" shape="rect" coords="410,210,419,222"></a>
+  <area href="#173" shape="rect" coords="419,210,428,222"></a>
+  <area href="#174" shape="rect" coords="427,210,436,222"></a>
+  <area href="#175" shape="rect" coords="436,210,445,222"></a>
+  <area href="#176" shape="rect" coords="444,210,453,222"></a>
+  <area href="#177" shape="rect" coords="317,226,326,238"></a>
+  <area href="#178" shape="rect" coords="325,226,334,238"></a>
+  <area href="#179" shape="rect" coords="334,226,343,238"></a>
+  <area href="#180" shape="rect" coords="342,226,351,238"></a>
+  <area href="#181" shape="rect" coords="351,226,360,238"></a>
+  <area href="#182" shape="rect" coords="359,226,368,238"></a>
+  <area href="#183" shape="rect" coords="368,226,377,238"></a>
+  <area href="#184" shape="rect" coords="376,226,385,238"></a>
+  <area href="#185" shape="rect" coords="385,226,394,238"></a>
+  <area href="#186" shape="rect" coords="393,226,402,238"></a>
+  <area href="#187" shape="rect" coords="402,226,411,238"></a>
+  <area href="#188" shape="rect" coords="410,226,419,238"></a>
+  <area href="#189" shape="rect" coords="419,226,428,238"></a>
+  <area href="#190" shape="rect" coords="427,226,436,238"></a>
+  <area href="#191" shape="rect" coords="436,226,445,238"></a>
+  <area href="#192" shape="rect" coords="444,226,453,238"></a>
+  <area href="#193" shape="rect" coords="73,172,82,184"></a>
+  <area href="#194" shape="rect" coords="81,172,90,184"></a>
+  <area href="#195" shape="rect" coords="90,172,99,184"></a>
+  <area href="#196" shape="rect" coords="98,172,107,184"></a>
+  <area href="#197" shape="rect" coords="107,172,116,184"></a>
+  <area href="#198" shape="rect" coords="115,172,124,184"></a>
+  <area href="#199" shape="rect" coords="124,172,133,184"></a>
+  <area href="#200" shape="rect" coords="132,172,141,184"></a>
+  <area href="#201" shape="rect" coords="141,172,150,184"></a>
+  <area href="#202" shape="rect" coords="149,172,158,184"></a>
+  <area href="#203" shape="rect" coords="158,172,167,184"></a>
+  <area href="#204" shape="rect" coords="166,172,175,184"></a>
+  <area href="#205" shape="rect" coords="175,172,184,184"></a>
+  <area href="#206" shape="rect" coords="183,172,192,184"></a>
+  <area href="#207" shape="rect" coords="192,172,201,184"></a>
+  <area href="#208" shape="rect" coords="200,172,209,184"></a>
+  <area href="#209" shape="rect" coords="73,188,82,200"></a>
+  <area href="#210" shape="rect" coords="81,188,90,200"></a>
+  <area href="#211" shape="rect" coords="90,188,99,200"></a>
+  <area href="#212" shape="rect" coords="98,188,107,200"></a>
+  <area href="#213" shape="rect" coords="107,188,116,200"></a>
+  <area href="#214" shape="rect" coords="115,188,124,200"></a>
+  <area href="#215" shape="rect" coords="124,188,133,200"></a>
+  <area href="#216" shape="rect" coords="132,188,141,200"></a>
+  <area href="#217" shape="rect" coords="141,188,150,200"></a>
+  <area href="#218" shape="rect" coords="149,188,158,200"></a>
+  <area href="#219" shape="rect" coords="158,188,167,200"></a>
+  <area href="#220" shape="rect" coords="166,188,175,200"></a>
+  <area href="#221" shape="rect" coords="175,188,184,200"></a>
+  <area href="#222" shape="rect" coords="183,188,192,200"></a>
+  <area href="#223" shape="rect" coords="192,188,201,200"></a>
+  <area href="#224" shape="rect" coords="200,188,209,200"></a>
+  <area href="#225" shape="rect" coords="317,172,326,184"></a>
+  <area href="#226" shape="rect" coords="325,172,334,184"></a>
+  <area href="#227" shape="rect" coords="334,172,343,184"></a>
+  <area href="#228" shape="rect" coords="342,172,351,184"></a>
+  <area href="#229" shape="rect" coords="351,172,360,184"></a>
+  <area href="#230" shape="rect" coords="359,172,368,184"></a>
+  <area href="#231" shape="rect" coords="368,172,377,184"></a>
+  <area href="#232" shape="rect" coords="376,172,385,184"></a>
+  <area href="#233" shape="rect" coords="385,172,394,184"></a>
+  <area href="#234" shape="rect" coords="393,172,402,184"></a>
+  <area href="#235" shape="rect" coords="402,172,411,184"></a>
+  <area href="#236" shape="rect" coords="410,172,419,184"></a>
+  <area href="#237" shape="rect" coords="419,172,428,184"></a>
+  <area href="#238" shape="rect" coords="427,172,436,184"></a>
+  <area href="#239" shape="rect" coords="436,172,445,184"></a>
+  <area href="#240" shape="rect" coords="444,172,453,184"></a>
+  <area href="#241" shape="rect" coords="317,188,326,200"></a>
+  <area href="#242" shape="rect" coords="325,188,334,200"></a>
+  <area href="#243" shape="rect" coords="334,188,343,200"></a>
+  <area href="#244" shape="rect" coords="342,188,351,200"></a>
+  <area href="#245" shape="rect" coords="351,188,360,200"></a>
+  <area href="#246" shape="rect" coords="359,188,368,200"></a>
+  <area href="#247" shape="rect" coords="368,188,377,200"></a>
+  <area href="#248" shape="rect" coords="376,188,385,200"></a>
+  <area href="#249" shape="rect" coords="385,188,394,200"></a>
+  <area href="#250" shape="rect" coords="393,188,402,200"></a>
+  <area href="#251" shape="rect" coords="402,188,411,200"></a>
+  <area href="#252" shape="rect" coords="410,188,419,200"></a>
+  <area href="#253" shape="rect" coords="419,188,428,200"></a>
+  <area href="#254" shape="rect" coords="427,188,436,200"></a>
+  <area href="#255" shape="rect" coords="436,188,445,200"></a>
+  <area href="#256" shape="rect" coords="444,188,453,200"></a>
+  <area href="#257" shape="rect" coords="73,141,82,153"></a>
+  <area href="#258" shape="rect" coords="81,141,90,153"></a>
+  <area href="#259" shape="rect" coords="90,141,99,153"></a>
+  <area href="#260" shape="rect" coords="98,141,107,153"></a>
+  <area href="#261" shape="rect" coords="107,141,116,153"></a>
+  <area href="#262" shape="rect" coords="115,141,124,153"></a>
+  <area href="#263" shape="rect" coords="124,141,133,153"></a>
+  <area href="#264" shape="rect" coords="132,141,141,153"></a>
+  <area href="#265" shape="rect" coords="141,141,150,153"></a>
+  <area href="#266" shape="rect" coords="149,141,158,153"></a>
+  <area href="#267" shape="rect" coords="158,141,167,153"></a>
+  <area href="#268" shape="rect" coords="166,141,175,153"></a>
+  <area href="#269" shape="rect" coords="175,141,184,153"></a>
+  <area href="#270" shape="rect" coords="183,141,192,153"></a>
+  <area href="#271" shape="rect" coords="192,141,201,153"></a>
+  <area href="#272" shape="rect" coords="200,141,209,153"></a>
+  <area href="#273" shape="rect" coords="73,157,82,169"></a>
+  <area href="#274" shape="rect" coords="81,157,90,169"></a>
+  <area href="#275" shape="rect" coords="90,157,99,169"></a>
+  <area href="#276" shape="rect" coords="98,157,107,169"></a>
+  <area href="#277" shape="rect" coords="107,157,116,169"></a>
+  <area href="#278" shape="rect" coords="115,157,124,169"></a>
+  <area href="#279" shape="rect" coords="124,157,133,169"></a>
+  <area href="#280" shape="rect" coords="132,157,141,169"></a>
+  <area href="#281" shape="rect" coords="141,157,150,169"></a>
+  <area href="#282" shape="rect" coords="149,157,158,169"></a>
+  <area href="#283" shape="rect" coords="158,157,167,169"></a>
+  <area href="#284" shape="rect" coords="166,157,175,169"></a>
+  <area href="#285" shape="rect" coords="175,157,184,169"></a>
+  <area href="#286" shape="rect" coords="183,157,192,169"></a>
+  <area href="#287" shape="rect" coords="192,157,201,169"></a>
+  <area href="#288" shape="rect" coords="200,157,209,169"></a>
+  <area href="#289" shape="rect" coords="317,141,326,153"></a>
+  <area href="#290" shape="rect" coords="325,141,334,153"></a>
+  <area href="#291" shape="rect" coords="334,141,343,153"></a>
+  <area href="#292" shape="rect" coords="342,141,351,153"></a>
+  <area href="#293" shape="rect" coords="351,141,360,153"></a>
+  <area href="#294" shape="rect" coords="359,141,368,153"></a>
+  <area href="#295" shape="rect" coords="368,141,377,153"></a>
+  <area href="#296" shape="rect" coords="376,141,385,153"></a>
+  <area href="#297" shape="rect" coords="385,141,394,153"></a>
+  <area href="#298" shape="rect" coords="393,141,402,153"></a>
+  <area href="#299" shape="rect" coords="402,141,411,153"></a>
+  <area href="#300" shape="rect" coords="410,141,419,153"></a>
+  <area href="#301" shape="rect" coords="419,141,428,153"></a>
+  <area href="#302" shape="rect" coords="427,141,436,153"></a>
+  <area href="#303" shape="rect" coords="436,141,445,153"></a>
+  <area href="#304" shape="rect" coords="444,141,453,153"></a>
+  <area href="#305" shape="rect" coords="317,157,326,169"></a>
+  <area href="#306" shape="rect" coords="325,157,334,169"></a>
+  <area href="#307" shape="rect" coords="334,157,343,169"></a>
+  <area href="#308" shape="rect" coords="342,157,351,169"></a>
+  <area href="#309" shape="rect" coords="351,157,360,169"></a>
+  <area href="#310" shape="rect" coords="359,157,368,169"></a>
+  <area href="#311" shape="rect" coords="368,157,377,169"></a>
+  <area href="#312" shape="rect" coords="376,157,385,169"></a>
+  <area href="#313" shape="rect" coords="385,157,394,169"></a>
+  <area href="#314" shape="rect" coords="393,157,402,169"></a>
+  <area href="#315" shape="rect" coords="402,157,411,169"></a>
+  <area href="#316" shape="rect" coords="410,157,419,169"></a>
+  <area href="#317" shape="rect" coords="419,157,428,169"></a>
+  <area href="#318" shape="rect" coords="427,157,436,169"></a>
+  <area href="#319" shape="rect" coords="436,157,445,169"></a>
+  <area href="#320" shape="rect" coords="444,157,453,169"></a>
+  <area href="#321" shape="rect" coords="73,110,82,122"></a>
+  <area href="#322" shape="rect" coords="81,110,90,122"></a>
+  <area href="#323" shape="rect" coords="90,110,99,122"></a>
+  <area href="#324" shape="rect" coords="98,110,107,122"></a>
+  <area href="#325" shape="rect" coords="107,110,116,122"></a>
+  <area href="#326" shape="rect" coords="115,110,124,122"></a>
+  <area href="#327" shape="rect" coords="124,110,133,122"></a>
+  <area href="#328" shape="rect" coords="132,110,141,122"></a>
+  <area href="#329" shape="rect" coords="141,110,150,122"></a>
+  <area href="#330" shape="rect" coords="149,110,158,122"></a>
+  <area href="#331" shape="rect" coords="158,110,167,122"></a>
+  <area href="#332" shape="rect" coords="166,110,175,122"></a>
+  <area href="#333" shape="rect" coords="175,110,184,122"></a>
+  <area href="#334" shape="rect" coords="183,110,192,122"></a>
+  <area href="#335" shape="rect" coords="192,110,201,122"></a>
+  <area href="#336" shape="rect" coords="200,110,209,122"></a>
+  <area href="#337" shape="rect" coords="73,126,82,138"></a>
+  <area href="#338" shape="rect" coords="81,126,90,138"></a>
+  <area href="#339" shape="rect" coords="90,126,99,138"></a>
+  <area href="#340" shape="rect" coords="98,126,107,138"></a>
+  <area href="#341" shape="rect" coords="107,126,116,138"></a>
+  <area href="#342" shape="rect" coords="115,126,124,138"></a>
+  <area href="#343" shape="rect" coords="124,126,133,138"></a>
+  <area href="#344" shape="rect" coords="132,126,141,138"></a>
+  <area href="#345" shape="rect" coords="141,126,150,138"></a>
+  <area href="#346" shape="rect" coords="149,126,158,138"></a>
+  <area href="#347" shape="rect" coords="158,126,167,138"></a>
+  <area href="#348" shape="rect" coords="166,126,175,138"></a>
+  <area href="#349" shape="rect" coords="175,126,184,138"></a>
+  <area href="#350" shape="rect" coords="183,126,192,138"></a>
+  <area href="#351" shape="rect" coords="192,126,201,138"></a>
+  <area href="#352" shape="rect" coords="200,126,209,138"></a>
+  <area href="#353" shape="rect" coords="317,110,326,122"></a>
+  <area href="#354" shape="rect" coords="325,110,334,122"></a>
+  <area href="#355" shape="rect" coords="334,110,343,122"></a>
+  <area href="#356" shape="rect" coords="342,110,351,122"></a>
+  <area href="#357" shape="rect" coords="351,110,360,122"></a>
+  <area href="#358" shape="rect" coords="359,110,368,122"></a>
+  <area href="#359" shape="rect" coords="368,110,377,122"></a>
+  <area href="#360" shape="rect" coords="376,110,385,122"></a>
+  <area href="#361" shape="rect" coords="385,110,394,122"></a>
+  <area href="#362" shape="rect" coords="393,110,402,122"></a>
+  <area href="#363" shape="rect" coords="402,110,411,122"></a>
+  <area href="#364" shape="rect" coords="410,110,419,122"></a>
+  <area href="#365" shape="rect" coords="419,110,428,122"></a>
+  <area href="#366" shape="rect" coords="427,110,436,122"></a>
+  <area href="#367" shape="rect" coords="436,110,445,122"></a>
+  <area href="#368" shape="rect" coords="444,110,453,122"></a>
+  <area href="#369" shape="rect" coords="317,126,326,138"></a>
+  <area href="#370" shape="rect" coords="325,126,334,138"></a>
+  <area href="#371" shape="rect" coords="334,126,343,138"></a>
+  <area href="#372" shape="rect" coords="342,126,351,138"></a>
+  <area href="#373" shape="rect" coords="351,126,360,138"></a>
+  <area href="#374" shape="rect" coords="359,126,368,138"></a>
+  <area href="#375" shape="rect" coords="368,126,377,138"></a>
+  <area href="#376" shape="rect" coords="376,126,385,138"></a>
+  <area href="#377" shape="rect" coords="385,126,394,138"></a>
+  <area href="#378" shape="rect" coords="393,126,402,138"></a>
+  <area href="#379" shape="rect" coords="402,126,411,138"></a>
+  <area href="#380" shape="rect" coords="410,126,419,138"></a>
+  <area href="#381" shape="rect" coords="419,126,428,138"></a>
+  <area href="#382" shape="rect" coords="427,126,436,138"></a>
+  <area href="#383" shape="rect" coords="436,126,445,138"></a>
+  <area href="#384" shape="rect" coords="444,126,453,138"></a>
+ </MAP>
+</OBJECT>
+<br /> </div>
+</div>
+<!--*/default*<br />-->
+		
+		
+		</td>
+		
+	</tr>
+</table>
+
+
+
+
+<br><img src="../qhlan3/space.gif" width="1" height="6"></td>
+	<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+</tr>
+<tr>
+	<td width="553" style="border-left: solid 1px black" bgcolor="white"><img src="../qhlan4/images/redline.gif" width="553" height="4"></td>
+	<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+</tr>
+<tr>
+	<td width="553" style="border-left: solid 1px black" bgcolor="white">
+		<table cellpadding="12" cellspacing="0" border="0" width="553">
+			<tr>
+				<td align="center" bgcolor="#F3F3F3" class="copyright"> Copyright <a href="http://www.sla-sweden.org/">Stockholm LAN Association</a> 2002-2003. All rights reserved.</td>
+			</tr>
+		</table></td>
+	<td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td>
+</tr>
+</table></td>
+<td width="180" valign="top" style="border-left: solid 1px black">
+<table cellpadding="0" cellspacing="0" border="0" width="180" height="100%">
+	<tr>
+		<td><img src="images/redline_b.gif" width="180" height="3"></td>
+	</tr>
+
+
+
+<tr>
+	<td>
+		<table cellpadding="6" cellspacing="0" border="0" width="180">
+			<tr>
+				<td align="center" bgcolor="#F5EAEA" class="main"><b>28/7 - 1/8 2004</b></td>
+			</tr>
+		</table></td>
+</tr>
+
+
+
+<tr>
+	<td><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+
+
+<tr>
+	<td>
+		<table cellpadding="6" cellspacing="0" border="0" width="180">
+			<tr>
+				<td align="left" valign="top" bgcolor="#CDDAEB" class="headline2">Sponsors</td>
+			</tr>
+			<tr>
+				<td align="left" valign="top" bgcolor="#E2ECF8" class="main">
+					<a href="http://www.mitsubishielectric.se/" target="_blank" class="bluelink">&#187; Mitsubishi Electric</a><br>
+					<font class="small">- Really nice projectors.</font><br>
+					<img src="../qhlan3/space.gif" width="1" height="15"><br>
+
+					<a href="http://www.dcs.net/" target="_blank" class="bluelink">&#187; DCS.net</a><br>
+					<font class="small">- Internet connection.</font><br>
+					<img src="../qhlan3/space.gif" width="1" height="15"><br>
+
+					<a href="http://www.sollentunaenergi.se/" target="_blank" class="bluelink">&#187; Sollentuna Energi</a><br>
+					<font class="small">- Fibre connection.</font><br>
+					<img src="../qhlan3/space.gif" width="1" height="15"><br>
+
+					&#187; More to be announced<br>
+					<font class="small">when negotiations are done</font><br>
+					<img src="../qhlan3/space.gif" width="1" height="6"><br>
+			</tr>
+		</table>
+	</td>
+</tr>
+
+
+
+<tr>
+	<td><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+
+
+
+<tr>
+	<td><form method="POST" name="l_login" onsubmit="return false">
+		<table cellpadding="6" cellspacing="0" border="0" width="180">
+			<tr>
+				<td align="left" valign="top" bgcolor="#EBD6D6" class="headline2">Login</td>
+			</tr>
+			<tr>
+				<td align="left" valign="top" bgcolor="#F5EAEA" class="main">
+					<table cellpadding="2" cellspacing="0" border="0" class="main" width="100%">
+						<tr>
+							<td align="right">Username:</td>
+							<td align="left"><input type="text" size="10" name="l_username" class="form"></td>
+						</tr>
+						<tr>
+							<td align="right">Password:</td>
+							<td align="left"><input type="password" size="10" name="l_password" class="form"></td>
+						</tr>
+						<tr>
+							<td align="center" colspan="2"><img src="../qhlan3/space.gif" width="1" height="6"><br><input type="submit" value="Login" class="form2"></td>
+						</tr>
+					</table>
+					<img src="../qhlan3/space.gif" width="1" height="6"><br>
+					<a href="signup.html" class="redlink">&#187; Register here</a><br>
+					<img src="../qhlan3/space.gif" width="1" height="6"></td>
+			</tr>
+		</table></td>
+</tr>
+
+
+
+
+<tr>
+	<td class="redline"><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+
+
+
+
+<tr>
+	<td>
+		<table cellpadding="6" cellspacing="0" border="0" width="180">
+			<tr>
+				<td align="left" valign="top" bgcolor="#CDDAEB" class="headline2">Statistics</td>
+			</tr>
+			<tr>
+				<td align="left" valign="top" bgcolor="#E2ECF8" class="main">
+Registered: <b>75</b><br />The lan is over.<br>Page views: <b>26376</b><br />Unique IPs: <b>2872</b><br />update stats (Thu 08:28:53)				</td>
+			</tr>
+		</table></td>
+</tr>
+
+
+<tr>
+	<td class="redline"><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+
+<tr>
+	<td>
+		<div id="l_seatinfo">
+		</div>
+	</td>
+</tr>
+
+<tr>
+	<td class="redline"><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+
+
+<tr>
+	<td height="100%" bgcolor="white" valign="top">
+	</td>
+</tr>
+<tr>
+	<td><img src="../qhlan4/images/redline.gif" width="180" height="4"></td>
+</tr>
+<tr>
+	<td>
+		<table cellpadding="12" cellspacing="0" border="0" width="180">
+			<tr>
+				<td align="center" valign="bottom" bgcolor="F3F3F3" class="copyright">Design: ljuglampa&nbsp;&nbsp;Script: Lorn/Eter</td>
+			</tr>
+		</table></td>
+</tr>
+</table></td><td align="left" valign="top" width="10" background="images/table_right.gif"><img src="../qhlan3/space.gif" width="1" height="1"></td></tr></table>
+
+<!--*/main*<br />-->
+
+ </body>
+</html>
+
+
+
+
