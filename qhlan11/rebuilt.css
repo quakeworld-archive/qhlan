@@ -11,11 +11,11 @@ form { margin: 0; }
 .bold { font-weight: bold; }
 .small { font-size: 11px; }
 #container { box-sizing: border-box; max-width: 960px; margin: 16px auto; background: #fff; border-radius: 4px; overflow: hidden; }
-#top { padding: 14px 20px; background: #16283a; }
-#logo a { color: #ffcb95; font: bold 28px/1 Arial, sans-serif; text-decoration: none; }
-#nav { padding-top: 6px; color: #8fa3b5; }
+#top { padding: 14px 20px; background: #fff; }
+#logo a { display: block; width: 210px; height: 36px; background: url(logo.jpg) no-repeat; font-size: 0; }
+#nav { padding-top: 9px; color: #56697a; }
 #nav a, #nav strong { margin-left: 12px; font-weight: bold; }
-#nav a { color: #d2e4f2; text-decoration: none; }
+#nav a { color: #1f5f8f; text-decoration: none; }
 #nav a:hover { text-decoration: underline; }
 #path { padding: 6px 20px; background: #dfe8f0; color: #56697a; font-size: 11px; }
 #main { padding: 20px; }

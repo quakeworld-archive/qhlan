@@ -1,14 +1,28 @@
-/* Redrawn for the archive: the pictures behind the logo, tabs and boxes of QHLAN 12-14 were never saved. */
+/* Redrawn for the archive: the pictures behind the header, tabs and boxes of QHLAN 12-14 were never saved. */
 body { background: #4d463d linear-gradient(#2a2622, #4d463d 420px) no-repeat; }
 #wrapper { width: 950px; margin: 0 auto; padding: 12px 0; }
-#logo { padding: 0; }
-#logo a, #wrapper #logo { display: block; width: 315px; height: 85px; font: bold 40px/85px Georgia, serif; color: #ecdf88; text-decoration: none; }
-#logo a::before, #wrapper #logo::before { content: "QHLAN 12"; }
-.qhlan13 #logo a::before { content: "QHLAN 13"; }
-.qhlan14 #wrapper #logo::before { content: "QHLAN 14"; }
+#logo { margin: 0; padding: 0; }
+#header { height: auto; margin-bottom: 4px; background: linear-gradient(to right, transparent 400px, #35302b 500px) 0 0 / 100% 100px no-repeat, url(logo.jpg) no-repeat, linear-gradient(#35302b, #35302b) 0 0 / 100% 100px no-repeat; }
+.qhlan13 #header { background: linear-gradient(to right, #211e1b, #35302b 500px) 0 0 / 100% 100px no-repeat; }
+#header_left { width: 500px; }
+#header_left .header_content { padding: 0; }
+#splash { width: 904px; padding: 12px 23px 0; }
+#splash p { margin: 0; }
+#splash:not(:has(p:not(:empty))) { display: none; }
+#logo a, #wrapper #logo { display: block; width: 500px; height: 100px; }
+.qhlan13 #logo a { background: url(../qhlan13/logo.png) no-repeat 24px center; }
+#header_right { width: 293px; }
+#header_right .header_content { padding: 27px 0; }
+#header_right img { display: block; float: left; }
+#header_right a:first-child img { border-radius: 4px 0 0 4px; }
+#header_right a:last-child img { border-radius: 0 4px 4px 0; }
+.qhlan14 #wrapper #logo { background: url(../qhlan14/logo.png) no-repeat left center; }
 #logo br { display: none; }
 #tabs li a { background: #332e29; border-radius: 4px 4px 0 0; }
 #tabs li.current_page_item a { background: #1e1c1a; }
+#tabs li:not(:has(a)) { width: 93px; height: 21px; font: bold 12px/20px sans-serif; text-align: center; color: #8a7f76; background: #332e29; border-bottom: 1px solid #705f53; border-radius: 4px 4px 0 0; }
+#navigation li { font: bold 1.3em Arial, sans-serif; color: #8a7f76; }
+#navigation li a { font-size: 1em; }
 #navigation { background: #1e1c1a; margin-bottom: 10px; border-radius: 4px; }
 .box { border: 1px solid #1e1c1a; border-radius: 4px; background: #35302b; box-sizing: border-box; }
 .box .box_title { background: #26221f; padding-left: 12px; color: #a3968e; }
